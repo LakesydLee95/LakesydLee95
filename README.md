@@ -1,31 +1,54 @@
-# 👋 Hi, I’m Olanrewaju Idris (@LakesydLee95)  
-I am passionate about **data analytics, process optimization, and problem-solving**. With a background in **Industrial Chemistry**, I leverage **data-driven insights** to enhance decision-making, especially in business and HR analytics.  
+Hi, I'm Olalekan Idris Olanrewaju 👋
 
-## 👀 Interests  
-- Data Analytics & Visualization  
-- Business Intelligence & Process Optimization  
-- HR Analytics & Workforce Planning  
-- Environmental Sustainability & Quality Control  
+Aspiring AI Engineer | Data Analyst | Python Learner
 
-## 🌱 Currently Learning  
-- Advanced Data Analytics with **Power BI & SQL**  
-- Microsoft Fabric & Power Automate  
-- Machine Learning for Business Decision-Making  
+I'm a Data Analyst with a background in Industrial Chemistry, interested in using technology, data and intelligent systems to solve practical problems.
 
-## 💞️ Looking to Collaborate On  
-- Data-driven research projects  
-- HR analytics & workforce optimization  
-- Business process automation  
+I'm currently transitioning into AI Engineering, building my foundation in Python, computer science, machine learning and artificial intelligence through structured learning and hands-on practice.
 
-## 📫 How to Reach Me  
-- LinkedIn: [Olanrewaju Idris](https://www.linkedin.com/in/olanrewajuidris)  
-- Email: **idrisolanrewaju870@gmail.com**  
-- Portfolio:  Read stories on the list “Reading List“ on Medium: https://medium.com/@lnrwjllkn/reading-list
+I believe in learning by building, understanding the logic behind the code and continuously improving through practical problem-solving.
 
-## 😄 Pronouns  
-He/Him  
+🧠 What I'm Learning
 
-## ⚡ Fun Fact  
-I enjoy exploring **geospatial analytics** and finding insights in unexpected data patterns!  
+- Python programming and problem-solving
+- Data structures and algorithms
+- Artificial Intelligence fundamentals
+- Machine Learning concepts and algorithms
+- Data preparation and statistical analysis
+- Generative AI and Large Language Models (LLMs)
+- SQL, APIs and Git/GitHub
 
-🚀 Let’s connect and build something amazing with data!
+🛠️ My Technical Background
+
+Data Analytics
+
+- Microsoft Excel
+- SQL / PostgreSQL
+- Power BI and DAX
+- Python (Pandas, NumPy, Matplotlib)
+
+Currently Developing
+
+- Python programming
+- Machine Learning
+- AI Engineering fundamentals
+- Software development and version control
+
+🚀 What I'm Working Towards
+
+- Strengthening my Python programming skills.
+- Developing practical projects that solve real-world problems.
+- Understanding how machine learning models work.
+- Exploring Generative AI and LLM applications.
+- Building towards a career in AI Engineering.
+
+🤝 Let's Connect
+
+I'm open to connecting with developers, data professionals and fellow AI learners.
+
+- LinkedIn: "Connect with me"  https://www.linkedin.com/in/idris-olanrewaju-b2a64a2b1?utm_source=share_via&utm_content=profile&utm_medium=member_android
+- GitHub: "@LakesydLee95" (https://github.com/LakesydLee95)
+
+---
+
+Learning, building and growing one project at a time. 🚀
